@@ -1,8 +1,8 @@
 class Musicli < Formula
   desc "YouTube Music in your terminal: search, offline favorites, history"
   homepage "https://github.com/ynoqpx/musicli"
-  url "https://github.com/ynoqpx/musicli/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "da62e0ad3211e843cf34c7da1397b8b3a8fbe90228b153d0ce15a58948b297c6"
+  url "https://github.com/ynoqpx/musicli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "41b3811a9cc7a4e31cb978aabc1fb72fe0e0bd64f1dd68430bb85bc2e909f256"
   license "MIT"
   head "https://github.com/ynoqpx/musicli.git", branch: "master"
 
