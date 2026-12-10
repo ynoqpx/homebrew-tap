@@ -1,8 +1,8 @@
 class Musicli < Formula
   desc "YouTube Music in your terminal: search, offline favorites, history"
   homepage "https://github.com/ynoqpx/musicli"
-  url "https://github.com/ynoqpx/musicli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "de4487f903c681303a961f703766fd4f881bb40c78d86be3978580983bf69970"
+  url "https://github.com/ynoqpx/musicli/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "ae9d11a42b5c93f4cc9dd09c8ded43c09588e62a4674f740085ae1b9ebcb8b1c"
   license "MIT"
   head "https://github.com/ynoqpx/musicli.git", branch: "master"
 
@@ -22,7 +22,6 @@ class Musicli < Formula
 
   def caveats
     <<~EOS
-      Alt keys need "Option as Meta" (Terminal, iTerm2) or macos_option_as_alt (kitty).
       Data lives in ~/.local/share/musicli. Stop background mpv: musicli stop
     EOS
   end
